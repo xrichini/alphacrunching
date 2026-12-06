@@ -145,5 +145,12 @@
     "wednesday": 14,
     "thursday": 33,
     "friday": 38
+  },
+  "2026-12-07": {
+    "monday": 29,
+    "tuesday": 29,
+    "wednesday": 29,
+    "thursday": 40,
+    "friday": 25
   }
 }
