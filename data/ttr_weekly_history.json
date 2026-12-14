@@ -152,5 +152,12 @@
     "wednesday": 38,
     "thursday": 14,
     "friday": 62
+  },
+  "2026-12-21": {
+    "monday": 62,
+    "tuesday": 62,
+    "wednesday": 25,
+    "thursday": 29,
+    "friday": 62
   }
 }
